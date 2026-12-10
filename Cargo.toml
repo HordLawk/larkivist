@@ -8,3 +8,4 @@ eframe = "0.38.0"
 xcap = "0.9"
 image = { version = "0.25", default-features = false, features = ["png"] }
 chrono = "0.4"
+ffmpeg-sidecar = "2.7"
