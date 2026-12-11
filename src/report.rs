@@ -8,6 +8,8 @@ pub(crate) enum Update {
         next_deadline: Instant,
         result: Result<PathBuf, String>,
     },
+    // An activity event was written; the number counts this session.
+    ActivityLogged(u64),
     Notice(String),
 }
 
